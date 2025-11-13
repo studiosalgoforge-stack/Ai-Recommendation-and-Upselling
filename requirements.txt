@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+matplotlib
+fpdf
+plotly
+google-generativeai
+scikit-learn
+joblib
